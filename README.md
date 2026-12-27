@@ -27,7 +27,7 @@
 ---
 
 ### Education & Training
-- **MA in Economics** (2022 - 2024, result pending) & **BA in Economics** (2015 - 2019), Tribhuvan University.
+- **MA in Economics** (2022 - 2024) & **BA in Economics** (2015 - 2019), Tribhuvan University.
 - **Technical Training:** Electric Vehicle Technician (KMC, 2024), CCTV & Networking (ENSSURE, 2023), Electrical Maintenance (2018).
 - **Languages:** Nepali (Native), English (Professional Working), Hindi (Conversational).
 
