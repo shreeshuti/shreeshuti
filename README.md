@@ -10,14 +10,30 @@
 ---
 
 ### About Me
-- **Focus:** Building clean, practical software and personal finance applications.
-- **Current Project:** Developing **[Poisa Kaha Gayo](https://github.com/shreeshuti/poisa_kaha_gayo)**, a Flutter personal finance and double-entry accounting app.
+- **Role:** Human Resources Officer at Paramount Motors Pvt. Ltd. (Kathmandu, Nepal) with 8+ years of experience across HR administration, payroll, procurement, and large-scale data operations.
+- **Compliance & Systems:** Strong background in Nepal Labor Act, SSF, CIT, and TDS compliance, Excel/VBA automation, and paperless workflows.
+- **Current Project:** Developing **[Poisa Kaha Gayo](https://github.com/shreeshuti/poisa_kaha_gayo)**, a Flutter personal finance and double-entry accounting application.
 - **Learning:** Flutter, Dart, PostgreSQL, and clean software architecture.
-- **Goal:** Ship reliable, useful tools and grow through open-source collaboration.
+- **Goal:** Ship practical tools that bridge accounting, operations, and everyday software.
 
 ---
 
-### Tech Stack
+### Career Highlights
+- **Human Resources Officer** — *Paramount Motors Pvt. Ltd. (VG Group)* (Jul 2026 - Present): Manages HR and administration for the Naxal office, recruitment, onboarding-to-exit cycles, attendance records, and cross-department coordination.
+- **HR & Administrative Officer** — *Bhanbhori Group of Companies* (Feb 2025 - Jul 2026): Supported payroll and overtime calculations, monthly SSF, CIT, and TDS filings, vendor relations, and a multi-company Excel/VBA HR system.
+- **Procurement & Operations Officer** — *Bikash Surgical Concern Pvt. Ltd.* (Jul 2023 - Feb 2025): Transitioned tender management to e-GP, handled medical equipment supply chains, and supported ledger tracking and digital staff records.
+- **District Supervisor & NID Head (Kavrepalanchok)** — *Department of National ID & Civil Registration* (May 2018 - Jul 2023): Led 108+ field staff and validated biometric and demographic records for 450,000+ citizens.
+
+---
+
+### Education & Training
+- **MA in Economics** (2022 - 2024, result pending) & **BA in Economics** (2015 - 2019), Tribhuvan University.
+- **Technical Training:** Electric Vehicle Technician (KMC, 2024), CCTV & Networking (ENSSURE, 2023), Electrical Maintenance (2018).
+- **Languages:** Nepali (Native), English (Professional Working), Hindi (Conversational).
+
+---
+
+### Tech Stack & Tools
 <p align="left">
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
@@ -34,6 +50,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Excel%20%26%20VBA-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 </p>
 
 ---
@@ -58,6 +75,7 @@
 ### Let's Connect
 - **LinkedIn:** [Suman Adhikari](https://www.linkedin.com/in/suman-vedanti)
 - **GitHub:** [shreeshuti](https://github.com/shreeshuti)
+- **Email:** adhikarysuman96@gmail.com
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=shreeshuti&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
